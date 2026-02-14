@@ -1,0 +1,209 @@
+/* ====== RESET ====== */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* ====== BODY ====== */
+body {
+  font-family: 'Georgia', serif;
+  background: linear-gradient(135deg, #ffe3ec, #ffb6c9);
+  color: #5a2a3b;
+  overflow-x: hidden;
+}
+
+/* ====== ANIMACIÓN DE APARICIÓN ====== */
+.fade-in {
+  opacity: 0;
+  transform: translateY(30px);
+  animation: fadeUp 1.2s ease forwards;
+}
+
+.fade-delay-1 { animation-delay: 0.4s; }
+.fade-delay-2 { animation-delay: 0.8s; }
+.fade-delay-3 { animation-delay: 1.2s; }
+.fade-delay-4 { animation-delay: 1.6s; }
+
+@keyframes fadeUp {
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* ====== PORTADA ====== */
+.hero {
+  height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  padding: 20px;
+}
+
+.hero-content {
+  background: rgba(255, 255, 255, 0.25);
+  backdrop-filter: blur(15px);
+  padding: 40px;
+  border-radius: 25px;
+  box-shadow: 0 15px 40px rgba(0,0,0,0.1);
+  max-width: 400px;
+}
+
+.hero h1 {
+  font-size: 32px;
+  margin-bottom: 15px;
+  color: #8b1e3f;
+}
+
+.hero p {
+  font-size: 16px;
+  margin-bottom: 25px;
+  color: #6e2a45;
+}
+
+/* ====== BOTÓN CENTRAL ====== */
+button {
+  padding: 12px 28px;
+  border-radius: 30px;
+  border: none;
+  background: linear-gradient(135deg, #ff6f91, #ff8fab);
+  color: white;
+  font-size: 15px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  box-shadow: 0 8px 20px rgba(255, 105, 135, 0.4);
+}
+
+button:hover {
+  transform: translateY(-3px) scale(1.05);
+  box-shadow: 0 12px 25px rgba(255, 105, 135, 0.5);
+}
+
+/* ====== SECCIONES GENERALES ====== */
+section {
+  padding: 80px 20px;
+  text-align: center;
+}
+
+section h2 {
+  font-size: 26px;
+  margin-bottom: 15px;
+  color: #8b1e3f;
+}
+
+section p {
+  max-width: 600px;
+  margin: 0 auto 20px auto;
+  line-height: 1.6;
+}
+
+/* ====== CARTA ====== */
+/* ====== CARTA ====== */
+.letter {
+  padding: 40px 20px !important; /* 🔥 anula el padding 80px */
+  min-height: auto;              /* quitamos el 70vh */
+  display: flex;
+  justify-content: center;
+}
+
+.letter-content {
+  background: rgba(255, 255, 255, 0.5);
+  padding: 40px;
+  border-radius: 20px;
+  max-width: 700px;
+  width: 100%;
+  backdrop-filter: blur(10px);
+  box-shadow: 0 10px 30px rgba(0,0,0,0.08);
+
+  font-family: 'Playfair Display', serif;
+  font-size: 20px;
+  line-height: 1.9;
+  color: #6e2a45;
+  white-space: pre-line;
+  text-align: left;
+  letter-spacing: 0.5px;
+}
+/* Primera línea más especial */
+.letter-content::first-line {
+  font-family: 'Dancing Script', cursive;
+  font-size: 26px;
+  color: #c2185b;
+}
+
+/* Animación suave */
+@keyframes fadeLetter {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+/* ====== CANCIONES ====== */
+.songs ul {
+  list-style: none;
+  padding: 0;
+  margin-top: 20px;
+}
+
+.songs li {
+  margin: 10px 0;
+  font-size: 18px;
+  color: #7a2f4f;
+  transition: 0.3s ease;
+}
+
+.songs li:hover {
+  transform: scale(1.05);
+  color: #c2185b;
+}
+
+.hidden {
+  display: none;
+}
+
+/* ====== GALERÍA ====== */
+.gallery-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+  gap: 15px;
+  margin-top: 25px;
+
+  /* 👇 FORZAMOS ALTURA IGUAL EN TODAS LAS FILAS */
+  grid-auto-rows: 220px;
+}
+
+/* Cada celda se convierte en contenedor fijo */
+.gallery-grid img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover; /* recorta sin deformar */
+  border-radius: 15px;
+  transition: transform 0.4s ease;
+  box-shadow: 0 8px 20px rgba(0,0,0,0.1);
+  display: block;
+}
+
+.gallery-grid img:hover {
+  transform: scale(1.05);
+}
+
+/* ====== MENSAJE FINAL ====== */
+.final-message {
+  font-size: 18px;
+  font-style: italic;
+  margin-top: 40px;
+  color: #7a2f4f;
+}
+
+#mainImage {
+  width: 100%;
+  height: 350px;      /* tamaño fijo */
+  object-fit: cover;  /* recorta sin deformar */
+  border-radius: 20px;
+  margin-bottom: 20px;
+  display: block;
+}

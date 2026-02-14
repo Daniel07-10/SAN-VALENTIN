@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Para Ti ❤️</title>
+  <link rel="stylesheet" href="style.css">
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital@1&family=Dancing+Script:wght@500&display=swap" rel="stylesheet">
+
+</head>
+<body>
+
+  <!-- ===== PORTADA ===== -->
+  <section class="hero">
+    <div class="hero-content fade-in">
+
+      <!-- 🔥 IMPORTANTE: quitamos el style inline -->
+      <img id="mainImage" src="public/fotos/3.jpg" alt="Nuestra foto">
+
+      <h1>Feliz San Valentín 💕</h1>
+      <p>Gracias por estos hermosos días a tu lado.</p>
+
+      <button id="openLetter">PRESIONA AQUÍ</button>
+    </div>
+  </section>
+
+  <!-- ===== CARTA ===== -->
+  <section class="letter hidden fade-in fade-delay-1" id="letterSection">
+    <div class="letter-content" id="letterContent">
+      <!-- Aquí se insertará tu mensaje desde JS -->
+    </div>
+  </section>
+
+  <!-- ===== CANCIONES ===== -->
+  <section class="songs fade-in fade-delay-2">
+    <h2>El día que tú quieras... 🎵</h2>
+    <p>Habrá una lista de canciones con las que pienso en ti 💗</p>
+
+    <button id="toggleSongs">Ver nuestras canciones</button>
+
+    <ul id="songList" class="hidden">
+      <li>DONDE NADIE PUEDA IR</li>
+      <li></li>
+      <li></li>
+    </ul>
+  </section>
+
+  <!-- ===== GALERÍA ===== -->
+  <section class="gallery fade-in fade-delay-3">
+    <h2>Nuestros momentos ✨</h2>
+
+    <div class="gallery-grid">
+      <img src="public/fotos/1.jpg" alt="">
+      <img src="public/fotos/2.jpg" alt="">
+      <img src="public/fotos/3.jpg" alt="">
+      <img src="public/fotos/4.jpg" alt="">
+      <img src="public/fotos/5.jpg" alt="">
+    </div>
+  </section>
+
+  <!-- ===== CONTADOR ===== -->
+  <section class="counter fade-in fade-delay-4">
+    <p id="timeTogether"></p>
+  </section>
+
+  <!-- ===== MENSAJE FINAL ===== -->
+  <section class="fade-in fade-delay-4">
+    <p class="final-message">
+      Y esta es solo la primera de muchas fechas que quiero celebrar contigo 💖
+    </p>
+  </section>
+
+  <script src="script.js"></script>
+</body>
+</html>
